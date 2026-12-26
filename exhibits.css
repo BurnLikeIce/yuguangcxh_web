@@ -20,10 +20,11 @@ nav{gap:clamp(20px,2.9vw,60px)}
  #lineup details:nth-child(3){animation-delay:130ms}
  #lineup details:nth-child(4){animation-delay:195ms}
  #lineup details:nth-child(5){animation-delay:260ms}
+ #lineup details:nth-child(6){animation-delay:325ms}
 }
 details{border-top:1px solid #996c4b55}
 details:last-child{border-bottom:1px solid #996c4b55}
-summary{cursor:pointer;display:grid;grid-template-columns:100px 1fr 24px;align-items:center;gap:12px;padding:22px 0;list-style:none;line-height:1.55}
+summary{cursor:pointer;display:grid;grid-template-columns:100px 1fr 24px;align-items:center;gap:12px;padding:18px 0;list-style:none;line-height:1.55}
 summary::-webkit-details-marker{display:none}
 summary:after{content:"+";font:23px Georgia;justify-self:center;color:var(--red)}
 details[open]>summary:after{content:"−"}
@@ -136,9 +137,9 @@ details[open]>summary:after{content:"−"}
  #events{padding-block:44px}
  #events .chapter{margin-bottom:22px}
  .programIntro p{margin:18px 0 26px}
- #lineup summary{grid-template-columns:1fr 20px;gap:5px;padding:15px 0}
+ #lineup summary{grid-template-columns:1fr 20px;gap:4px;padding:12px 0}
  #lineup summary small{grid-column:span 2;font-size:12px}
- #lineup p{margin:0 9px 0 0;padding-bottom:22px;font-size:14px}
+ #lineup p{margin:0 9px 0 0;padding-bottom:17px;font-size:14px}
  .essay{display:block;margin-top:34px}.essay button{margin-top:8px;font-size:14px;text-align:left}
  .case .folio{display:block;min-height:0}
  .case #inside .micro{font-size:9px;letter-spacing:.14em}
