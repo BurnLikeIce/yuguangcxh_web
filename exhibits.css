@@ -8,7 +8,8 @@ nav{gap:clamp(20px,2.9vw,60px)}
 .project p{font-size:clamp(13px,1vw,17px);text-wrap:balance;line-height:1.65;margin-bottom:20px;color:#decaba}
 .project .line{margin:auto 0 0;font-size:13px;gap:10px;padding-bottom:3px;border-color:#d9a66877}
 .project:hover .art,.project:focus-visible .art{box-shadow:0 12px 56px #ef9f4a44,0 0 0 2px #ebc18a}
-.lab{background:url(assets/lab.webp) center/100% 100%}
+.lab{background:var(--lab-art,url(assets/lab.webp)) center/100% 100%}
+.project.waiting .tree,.show.waiting .court{background-image:none}
 .tree{background:url(assets/extra.webp) center/300% 100%}
 #events{padding:clamp(64px,7vw,112px) 0}
 .program{display:grid;grid-template-columns:34% minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:8%}
@@ -74,7 +75,7 @@ details[open]>summary:after{content:"−"}
 .turnPage{border-top:1px solid #90552a38;display:flex;gap:15px;justify-content:flex-end;padding:20px 6%;width:100%;font-size:14px;color:var(--accent);background:#fff9ea}
 .turnPage:hover svg{transform:translateX(5px)}
 #panel.labView{--accent:#176261;background:#edf5ef}
-.labhead{background:linear-gradient(95deg,#062d30,#063d3ffa 64%,#0f414155),url(assets/lab.webp) right 41%/39% auto no-repeat,#0a3837;color:white;padding:44px 6% 35px}
+.labhead{background:linear-gradient(95deg,#062d30,#063d3ffa 64%,#0f414155),var(--lab-art,url(assets/lab.webp)) right 41%/39% auto no-repeat,#0a3837;color:white;padding:44px 6% 35px}
 .labView #inside .labhead :is(.role,.micro){color:#aee1db}
 .labView #inside .labhead p{color:#e1f4ed;max-width:64%;margin-bottom:0}
 .tracks{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;padding:26px 6% 36px}
@@ -92,7 +93,7 @@ details[open]>summary:after{content:"−"}
 .bubble:nth-of-type(3){animation-delay:.4s}.slip{border-left:3px solid #22507e;display:grid;gap:8px;background:white;animation:rise .6s .6s backwards}
 .slip small{color:#786248}.slip strong{color:#24527b!important}
 #panel.jackView{--accent:#225b57}
-.route{background:url(assets/map.jpg) center/100% 100%;position:relative;min-height:492px}
+.route{background:url(assets/map.webp) center/100% 100%;position:relative;min-height:492px}
 .trail{display:flex;flex-direction:column-reverse;align-items:center;justify-content:space-between;position:absolute;inset:12% 0 13%}
 .trail button{border-radius:32px;padding:8px 24px;font-size:14px;color:#264641;box-shadow:0 7px 16px #37220d29;background:#fff8e6e8;border:1px solid #d5b777}
 .trail button:first-child{margin-right:31%}.trail button:last-child{margin-left:39%}

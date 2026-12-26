@@ -140,3 +140,15 @@ trick.onclick=async()=>{
  hint.textContent=reveal?'你心里的那张牌，是不是消失了？':'再选一张，记住花色和点数。这次也别说出来。';
  trick.innerHTML=(reveal?'再玩一次':'我记住了')+arrow;trick.disabled=false
 };
+
+// Draw the small first-screen artwork immediately, then swap in decoded details.
+window.addEventListener('load', () => {
+ for (const key of ['ace','velvet','deck','lab']) {
+  const img = new Image();
+  img.fetchPriority = key === 'ace' ? 'high' : 'low';
+  img.src = 'assets/' + key + '.webp';
+  img.decode().then(() => {
+   document.documentElement.style.setProperty('--' + key + '-art', 'url("' + img.src + '")');
+  }).catch(() => { /* Retain the small artwork if the connection drops. */ });
+ }
+}, {once:true});

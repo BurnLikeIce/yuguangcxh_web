@@ -68,7 +68,7 @@ function connect(i){
  $('#excerpt').innerHTML='<h3>'+notes[i][0]+'</h3><p>'+notes[i][1]+'</p>'
 }
 function resume(){
- show(`<img class="headshot" alt="崔小虎" src="assets/portrait.jpg"><div class="micro">CUI XIAOHU &nbsp; / &nbsp; 2026</div>
+ show(`<img class="headshot" alt="崔小虎" src="assets/portrait.webp"><div class="micro">CUI XIAOHU &nbsp; / &nbsp; 2026</div>
  <h2 id="heading">崔小虎</h2><strong>AI 产品经理　·　独立开发者　·　创作者</strong>
  <p>杭州电子科技大学 · 软件工程本科（2016 — 2021）<br>产品设计、前后端开发、数据库设计、接口集成、部署与业务验收。</p>
  <h3 class="brief">职业经历</h3>
