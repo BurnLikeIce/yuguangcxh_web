@@ -141,14 +141,22 @@ trick.onclick=async()=>{
  trick.innerHTML=(reveal?'再玩一次':'我记住了')+arrow;trick.disabled=false
 };
 
-// Draw the small first-screen artwork immediately, then swap in decoded details.
-window.addEventListener('load', () => {
- for (const key of ['ace','velvet','deck','lab']) {
-  const img = new Image();
-  img.fetchPriority = key === 'ace' ? 'high' : 'low';
-  img.src = 'assets/' + key + '.webp';
-  img.decode().then(() => {
-   document.documentElement.style.setProperty('--' + key + '-art', 'url("' + img.src + '")');
-  }).catch(() => { /* Retain the small artwork if the connection drops. */ });
+// Keep the small artwork until its replacement is decoded.
+function sharpen(key) {
+ const img = new Image();
+ img.fetchPriority = key === 'ace' ? 'high' : 'low';
+ img.src = 'assets/' + key + '.webp';
+ img.decode().then(() => {
+  document.documentElement.style.setProperty('--' + key + '-art', 'url("' + img.src + '")');
+ }).catch(() => { /* The lightweight artwork still works offline. */ });
+}
+['ace','velvet','deck','lab'].forEach(sharpen);
+const detailObserver = new IntersectionObserver(entries => {
+ for (const entry of entries) {
+  if (!entry.isIntersecting) continue;
+  sharpen(entry.target.id === 'work' ? 'extra' : 'courts');
+  detailObserver.unobserve(entry.target);
  }
-}, {once:true});
+}, {rootMargin:'70% 0px'});
+detailObserver.observe($('#work'));
+detailObserver.observe($('#magic'));

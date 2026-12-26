@@ -9,8 +9,7 @@ nav{gap:clamp(20px,2.9vw,60px)}
 .project .line{margin:auto 0 0;font-size:13px;gap:10px;padding-bottom:3px;border-color:#d9a66877}
 .project:hover .art,.project:focus-visible .art{box-shadow:0 12px 56px #ef9f4a44,0 0 0 2px #ebc18a}
 .lab{background:var(--lab-art,url(assets/lab.webp)) center/100% 100%}
-.project.waiting .tree,.show.waiting .court{background-image:none}
-.tree{background:url(assets/extra.webp) center/300% 100%}
+.tree{background:var(--extra-art,url(assets/extra.webp)) center/300% 100%}
 #events{padding:clamp(64px,7vw,112px) 0}
 .program{display:grid;grid-template-columns:34% minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:8%}
 .programIntro p{margin:24px 0 32px;color:#decabb;font-size:15px;max-width:23em;line-height:1.95;text-wrap:balance}
@@ -57,7 +56,7 @@ details[open]>summary:after{content:"−"}
 .trump b{position:absolute;top:4%;left:4%;font:600 21cqw/.96 'Times New Roman',serif;text-align:center;width:19%;z-index:1}
 .trump small{display:block;font:normal 19cqw/1 Georgia,'Times New Roman',serif}
 .trump b:last-child{inset:auto 4% 4% auto;transform:rotate(180deg)}
-.court{display:block;position:absolute;inset:10% 21.5%;background:url(assets/courts.webp) left/300% 100%;mix-blend-mode:multiply}
+.court{display:block;position:absolute;inset:10% 21.5%;background:var(--courts-art,url(assets/courts.webp)) left/300% 100%;mix-blend-mode:multiply}
 .court-Q{background-position:center}.court-J{background-position:right}
 .show p{text-wrap:balance}
 @media(max-width:740px){.show p{max-width:20em}}
@@ -103,7 +102,7 @@ details[open]>summary:after{content:"−"}
 #panel.treeView{--accent:#37583a}
 .treeView .folio{display:grid;grid-template-columns:1fr 1fr;background:#152e26;color:white}
 .libIntro{padding:52px 7% 48px;grid-column:span 2;background:#102a22;position:relative;isolation:isolate;overflow:hidden}
-.libIntro:before{content:"";position:absolute;z-index:-1;right:0;top:0;height:100%;width:41%;background:linear-gradient(90deg,#102a22,transparent 66%),url(assets/extra.webp) center 39%/310% auto;opacity:.75}
+.libIntro:before{content:"";position:absolute;z-index:-1;right:0;top:0;height:100%;width:41%;background:linear-gradient(90deg,#102a22,transparent 66%),var(--extra-art,url(assets/extra.webp)) center 39%/310% auto;opacity:.75}
 .treeView #inside .libIntro .micro,.treeView #inside .libIntro .role{color:#f9dda3}
 .treeView #inside .libIntro p{color:#f6f4df;max-width:62%;margin:0}
 .shelf{display:flex;justify-content:center;align-items:end;padding:32px 10px 0;gap:7px}
